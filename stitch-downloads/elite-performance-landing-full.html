@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ELITE PERFORMANCE: Protocolo de 8 Semanas</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700;800&amp;family=Plus+Jakarta+Sans:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-secondary-container": "#b4b5b5",
+                        "surface-container-highest": "#343535",
+                        "tertiary-container": "#d9e0f5",
+                        "surface-variant": "#343535",
+                        "primary-container": "#c8f000",
+                        "on-background": "#e3e2e2",
+                        "tertiary-fixed": "#dce2f7",
+                        "secondary-fixed": "#e2e2e2",
+                        "tertiary": "#fffcff",
+                        "on-surface": "#e3e2e2",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "error": "#ffb4ab",
+                        "on-secondary": "#2f3131",
+                        "surface-bright": "#383939",
+                        "primary": "#fcffe5",
+                        "on-tertiary-container": "#5c6375",
+                        "surface-dim": "#121414",
+                        "surface-container": "#1f2020",
+                        "primary-fixed-dim": "#b1d500",
+                        "tertiary-fixed-dim": "#c0c6db",
+                        "outline-variant": "#454933",
+                        "secondary-container": "#454747",
+                        "on-surface-variant": "#c5c9ac",
+                        "on-primary-container": "#576a00",
+                        "surface-container-low": "#1b1c1c",
+                        "on-tertiary-fixed": "#141b2b",
+                        "outline": "#8f9379",
+                        "inverse-on-surface": "#303031",
+                        "inverse-surface": "#e3e2e2",
+                        "on-error-container": "#ffdad6",
+                        "error-container": "#93000a",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "inverse-primary": "#536500",
+                        "surface-container-lowest": "#0d0e0f",
+                        "on-tertiary-fixed-variant": "#404758",
+                        "on-primary": "#2a3400",
+                        "primary-fixed": "#caf208",
+                        "surface-container-high": "#292a2a",
+                        "on-error": "#690005",
+                        "surface": "#121414",
+                        "on-tertiary": "#293040",
+                        "background": "#121414",
+                        "on-primary-fixed-variant": "#3e4c00",
+                        "on-primary-fixed": "#171e00",
+                        "surface-tint": "#b1d500",
+                        "on-secondary-fixed-variant": "#454747",
+                        "secondary": "#c6c6c7"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "stack-sm": "8px",
+                        "container-max": "1280px",
+                        "margin-page": "40px",
+                        "stack-md": "24px",
+                        "stack-lg": "48px",
+                        "unit": "4px",
+                        "gutter": "24px"
+                    },
+                    fontFamily: {
+                        "h1": ["Lexend"],
+                        "label-bold": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "h3": ["Lexend"],
+                        "stat-value": ["Lexend"],
+                        "h2": ["Lexend"]
+                    },
+                    fontSize: {
+                        "h1": ["64px", { "lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "label-bold": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h3": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "stat-value": ["24px", { "lineHeight": "1.0", "fontWeight": "700" }],
+                        "h2": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #0A0A0A; color: #e3e2e2; }
+        .noise-bg {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+        .glow-lime { box-shadow: 0 0 30px rgba(200, 240, 0, 0.15); }
+        .card-border { border: 1px solid rgba(255, 255, 255, 0.06); }
+        .hover-lime-border:hover { border-left-color: #c8f000; box-shadow: -4px 0 20px -5px rgba(200,240,0,0.2); }
+        
+        /* FAQ Accordion Transitions */
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+        details[open] summary ~ * { animation: sweep .3s ease-in-out; }
+        @keyframes sweep {
+            0%    {opacity: 0; transform: translateY(-10px)}
+            100%  {opacity: 1; transform: translateY(0)}
+        }
+    </style>
+</head>
+<body class="bg-background noise-bg font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Navbar -->
+<nav class="bg-surface/80 backdrop-blur-xl dark:bg-surface/80 text-primary-fixed dark:text-primary-fixed fixed top-0 w-full z-50 border-b border-white/10 shadow-2xl shadow-primary-fixed/5">
+<div class="flex justify-between items-center w-full px-margin-page py-stack-sm max-w-container-max mx-auto">
+<div class="font-h3 text-stat-value text-primary-fixed tracking-tighter italic">ELITE PE</div>
+<div class="hidden md:flex space-x-stack-md">
+<a class="font-label-bold text-label-bold uppercase tracking-widest text-on-surface-variant dark:text-on-surface-variant hover:text-primary-fixed transition-all duration-300" href="#programa">Programa</a>
+<a class="font-label-bold text-label-bold uppercase tracking-widest text-on-surface-variant dark:text-on-surface-variant hover:text-primary-fixed transition-all duration-300" href="#depoimentos">Depoimentos</a>
+<a class="font-label-bold text-label-bold uppercase tracking-widest text-on-surface-variant dark:text-on-surface-variant hover:text-primary-fixed transition-all duration-300" href="#garantia">Garantia</a>
+<a class="font-label-bold text-label-bold uppercase tracking-widest text-on-surface-variant dark:text-on-surface-variant hover:text-primary-fixed transition-all duration-300" href="#faq">FAQ</a>
+</div>
+<a class="font-label-bold text-label-bold uppercase tracking-widest bg-primary-container text-on-primary-container px-6 py-2 rounded hover:opacity-90 transition-all duration-300 hover:scale-95" href="#oferta">QUERO AGORA</a>
+</div>
+</nav>
+<!-- HERO -->
+<header class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden px-margin-page">
+<div class="absolute inset-0 bg-gradient-to-b from-primary-fixed/5 to-transparent z-0"></div>
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-stack-lg relative z-10 w-full">
+<div class="flex flex-col justify-center space-y-stack-md">
+<div class="inline-flex items-center space-x-2 bg-surface-container card-border rounded-full px-4 py-2 w-max">
+<span class="material-symbols-outlined text-primary-fixed" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-bold text-label-bold uppercase text-on-surface">MÉTODO VALIDADO POR +2.000 ALUNOS</span>
+</div>
+<h1 class="font-h1 text-h1 text-on-surface uppercase">QUEIME A GORDURA ABDOMINAL QUE NENHUMA DIETA CONSEGUIU</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">Um protocolo de 8 semanas criado por especialista em fisiologia do exercício para resultados rápidos e duradouros.</p>
+<div class="flex flex-col sm:flex-row gap-stack-sm pt-stack-sm">
+<a class="bg-primary-container text-on-primary-container font-label-bold text-label-bold uppercase px-8 py-4 rounded text-center glow-lime hover:scale-95 transition-transform" href="#oferta">Quero Começar Agora</a>
+<a class="card-border text-on-surface font-label-bold text-label-bold uppercase px-8 py-4 rounded text-center hover:border-primary-fixed transition-colors" href="#programa">Ver como funciona</a>
+</div>
+<div class="flex items-center space-x-stack-sm pt-stack-md text-on-surface-variant">
+<div class="flex -space-x-2">
+<img alt="Aluno 1" class="w-8 h-8 rounded-full border-2 border-surface" data-alt="A small circular profile picture of a fit individual. The lighting is studio quality, emphasizing their fitness results. The background is dark and moody. This image serves as a micro-testimonial avatar in a high-contrast, dark mode interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUp1JYlnI4C_G3vt6VObhINEA-vxICKGbG--HnsG_gSuzLOHMIKQNLlKivhAm6iRCjuTMTmyDuOxWTgtIPrHO7hkVtiH2y4tILqUXXxs2GRjXxT46OxrHfHbmIwhj6e5PY94LDh_18VXXtThAQNXzgSYBVy9eTAHtliaknT9OlUPxFg2qrp2Q40BMK88_KFMCKDffaGkZDjjTnc3z6-8RXBoa2Vd_IUDkHVXLls5FAW61R_Qu4sWr_-oQSrnHg5Fh7mpZam9rP35Y"/>
+<img alt="Aluno 2" class="w-8 h-8 rounded-full border-2 border-surface" data-alt="A small circular profile picture of a fit individual. The lighting is studio quality, emphasizing their fitness results. The background is dark and moody. This image serves as a micro-testimonial avatar in a high-contrast, dark mode interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg9W5mDLeLDtYNNVv3JJ8OO1cvRvHqWKkW-02l3PPgMVqPMCfhBTe8BiiW0MRodFBpK4-GSGS1zioegjOZNeMhd1jNQ2bQw0kmvqhz80d9kg8rVwsNKGthEKKvz_qqzY0EhTzmLixrCUA0z4YTLBAw80qafG55pHn8yxG6OAKPTA-QKgpyiCtZcLSC4AWM0p2mVX9PbfKH6NfafcgRrCzWhRIWUANU71jnIRPjtCONHLz1F3OveY0n-53S1BDx2APiotHnQMo3uJk"/>
+<img alt="Aluno 3" class="w-8 h-8 rounded-full border-2 border-surface" data-alt="A small circular profile picture of a fit individual. The lighting is studio quality, emphasizing their fitness results. The background is dark and moody. This image serves as a micro-testimonial avatar in a high-contrast, dark mode interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJZYrm3wGej-REtHKx7fr-pUxeOAcDnXp64kUcErKRoe7mUQD6uKVo3dqI1imTyHAGah-qR1MTfugP03vbiQhVctJUjYhyPUyy7YNlZAzfxg2WdiXhbT4ewnIxo6TyacHYcjHWbPnoHVhHsdhSeemQ6Re9oLnlTAulLAozrk4aM7tWHyh62KjGMm5tVM61WZ76w2NBPnkkYeVYHkLP_cArFlCQdvaB1laIzLd6ZHcs8p_yitXDPefzeliAkI-t1wpxxNxAfd7SMWc"/>
+</div>
+<span class="font-label-bold text-label-bold">Junte-se à Elite</span>
+</div>
+</div>
+<div class="relative flex justify-center items-center">
+<div class="absolute inset-0 bg-primary-fixed/20 blur-[100px] rounded-full"></div>
+<img alt="Product Mockup" class="relative z-10 w-full max-w-md rounded-xl card-border shadow-2xl" data-alt="A high-quality digital product mockup featuring a sleek tablet and smartphone displaying a fitness app interface. The devices are floating slightly against a dark, textured background. Neon lime accents highlight the user interface elements on the screens. The lighting is dramatic, emphasizing the premium quality of the digital program." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxCm3Pj9dk4HXjuCfe0mxQ148nU1qHv1nGnW19VOvBzVguYxhdLYR4VxWCePm2qnOU7raI27V_t7vYQsr-WCR57gtZt37ZpzodcItPNH5xWgr1JEDQLlkJfxOk2mywPmJJQjU6XYFqFKb1aW9-51dUgk4ZV1_wEcECkIYn85OXi4zSn88_t4tbLLAraoRfAPzA-XdHn_a5AKO1iam_sdHZ666sp7kla-FVj4_wbyQSUaNM1HIpWnntTm5e2U2R9NmSf_lGnStEBXM"/>
+</div>
+</div>
+</header>
+<!-- IMPACT NUMBERS -->
+<section class="py-stack-lg border-y border-white/5 bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-page grid grid-cols-2 md:grid-cols-4 gap-stack-md text-center">
+<div class="space-y-2">
+<div class="font-h2 text-h2 text-primary-fixed">+2.000</div>
+<div class="font-label-bold text-label-bold text-on-surface-variant uppercase">Alunos</div>
+</div>
+<div class="space-y-2">
+<div class="font-h2 text-h2 text-primary-fixed">8</div>
+<div class="font-label-bold text-label-bold text-on-surface-variant uppercase">Semanas</div>
+</div>
+<div class="space-y-2">
+<div class="font-h2 text-h2 text-primary-fixed">4.9<span class="text-stat-value">★</span></div>
+<div class="font-label-bold text-label-bold text-on-surface-variant uppercase">Avaliação</div>
+</div>
+<div class="space-y-2">
+<div class="font-h2 text-h2 text-primary-fixed">100%</div>
+<div class="font-label-bold text-label-bold text-on-surface-variant uppercase">Digital</div>
+</div>
+</div>
+</section>
+<!-- IDENTIFICATION -->
+<section class="py-24 px-margin-page max-w-container-max mx-auto">
+<h2 class="font-h2 text-h2 text-center uppercase mb-stack-lg">VOCÊ SE IDENTIFICA?</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-stack-md">
+<div class="bg-surface-container card-border p-6 rounded transition-all duration-300 hover-lime-border flex flex-col items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed text-4xl" data-icon="fitness_center">fitness_center</span>
+<p class="font-body-lg text-body-lg text-on-surface">Malha há meses e a barriga não some</p>
+</div>
+<div class="bg-surface-container card-border p-6 rounded transition-all duration-300 hover-lime-border flex flex-col items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed text-4xl" data-icon="restaurant">restaurant</span>
+<p class="font-body-lg text-body-lg text-on-surface">Faz dietas restritivas e volta a engordar</p>
+</div>
+<div class="bg-surface-container card-border p-6 rounded transition-all duration-300 hover-lime-border flex flex-col items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed text-4xl" data-icon="battery_0_bar">battery_0_bar</span>
+<p class="font-body-lg text-body-lg text-on-surface">Sente falta de energia o dia todo</p>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 4 — APRESENTAÇÃO DA SOLUÇÃO -->
+<section class="py-24 px-margin-page bg-surface-container-lowest border-y border-white/5" id="programa">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center">
+<div class="relative flex justify-center items-center">
+<div class="absolute inset-0 bg-primary-fixed/10 blur-[80px] rounded-full"></div>
+<img alt="App Interface" class="relative z-10 w-full max-w-md rounded-xl card-border shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQefYx9cag1DWxd5tPyxRGHya8-JtAKfRRus1soySaJh9hnUJcX_B0LlqvRIJXNbMgh7KVCgZg7dpdTBukCABuGtw9jQk6S85vZMC06YJZU1mP-_z6LqmKmpLU6VAYbEDLHmYsNomBiGQFSsOnpQXY2OQFIrR9g919r96XuUMLLIi633ZJ2axlbKM1zo1p7EHufhOuTuVidSNIdst2vR_6v-hQGZp7PDR0jcats7vIzb04zLZ1NctodI6RfXDC9mL--DDbqiTc_uk"/>
+</div>
+<div class="flex flex-col space-y-stack-md">
+<h2 class="font-h2 text-h2 text-on-surface uppercase">O FIM DO EFEITO SANFONA</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">O Protocolo Elite não é mais uma dieta da moda. É um sistema baseado em fisiologia avançada que transforma seu corpo em uma máquina de queimar gordura 24 horas por dia.</p>
+<ul class="space-y-4 pt-4">
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed mt-1" data-icon="check_circle">check_circle</span>
+<div>
+<h4 class="font-h3 text-stat-value text-on-surface">Treinos Curtos e Intensos</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Apenas 30 minutos por dia, no conforto da sua casa ou na academia.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed mt-1" data-icon="check_circle">check_circle</span>
+<div>
+<h4 class="font-h3 text-stat-value text-on-surface">Nutrição Inteligente</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Sem cortar seus alimentos favoritos. Aprenda a combinar macronutrientes.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed mt-1" data-icon="check_circle">check_circle</span>
+<div>
+<h4 class="font-h3 text-stat-value text-on-surface">Acompanhamento e Metas</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Plano detalhado semana a semana para você nunca se sentir perdido.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 5 — O QUE VOCÊ RECEBE -->
+<section class="py-24 px-margin-page max-w-container-max mx-auto">
+<div class="text-center mb-stack-lg">
+<h2 class="font-h2 text-h2 uppercase">O QUE VOCÊ VAI RECEBER</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-4">Tudo o que você precisa para garantir seu resultado.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-stack-md">
+<div class="bg-surface-container card-border p-8 rounded transition-all duration-300 relative overflow-hidden group hover-lime-border">
+<div class="absolute top-4 right-4 bg-primary-fixed/20 text-primary-fixed font-label-bold text-[10px] uppercase px-2 py-1 rounded">Incluso</div>
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-4 block group-hover:scale-110 transition-transform" data-icon="menu_book">menu_book</span>
+<h3 class="font-h3 text-stat-value text-on-surface mb-2">Guia Alimentar Flexível</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Manual completo para estruturar suas refeições sem sofrimento.</p>
+</div>
+<div class="bg-surface-container card-border p-8 rounded transition-all duration-300 relative overflow-hidden group hover-lime-border">
+<div class="absolute top-4 right-4 bg-primary-fixed/20 text-primary-fixed font-label-bold text-[10px] uppercase px-2 py-1 rounded">Incluso</div>
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-4 block group-hover:scale-110 transition-transform" data-icon="play_circle">play_circle</span>
+<h3 class="font-h3 text-stat-value text-on-surface mb-2">Videoaulas de Treino</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Execução perfeita de todos os exercícios com instruções detalhadas.</p>
+</div>
+<div class="bg-surface-container card-border p-8 rounded transition-all duration-300 relative overflow-hidden group hover-lime-border">
+<div class="absolute top-4 right-4 bg-primary-fixed/20 text-primary-fixed font-label-bold text-[10px] uppercase px-2 py-1 rounded">Incluso</div>
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-4 block group-hover:scale-110 transition-transform" data-icon="monitoring">monitoring</span>
+<h3 class="font-h3 text-stat-value text-on-surface mb-2">Planilha de Evolução</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Acompanhe seu progresso e ajuste a rota com ferramentas visuais.</p>
+</div>
+<div class="bg-surface-container card-border p-8 rounded transition-all duration-300 relative overflow-hidden group hover-lime-border">
+<div class="absolute top-4 right-4 bg-primary-fixed/20 text-primary-fixed font-label-bold text-[10px] uppercase px-2 py-1 rounded">Bônus Especial</div>
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-4 block group-hover:scale-110 transition-transform" data-icon="restaurant_menu">restaurant_menu</span>
+<h3 class="font-h3 text-stat-value text-on-surface mb-2">E-book: 50 Receitas Anabólicas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Opções deliciosas que se encaixam perfeitamente nos seus macros.</p>
+</div>
+<div class="bg-surface-container card-border p-8 rounded transition-all duration-300 relative overflow-hidden group hover-lime-border">
+<div class="absolute top-4 right-4 bg-primary-fixed/20 text-primary-fixed font-label-bold text-[10px] uppercase px-2 py-1 rounded">Bônus Especial</div>
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-4 block group-hover:scale-110 transition-transform" data-icon="forum">forum</span>
+<h3 class="font-h3 text-stat-value text-on-surface mb-2">Acesso à Comunidade VIP</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Troque experiências e motive-se com outros alunos da Elite.</p>
+</div>
+<div class="bg-surface-container card-border p-8 rounded transition-all duration-300 relative overflow-hidden group hover-lime-border">
+<div class="absolute top-4 right-4 bg-primary-fixed/20 text-primary-fixed font-label-bold text-[10px] uppercase px-2 py-1 rounded">Bônus Especial</div>
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-4 block group-hover:scale-110 transition-transform" data-icon="psychology">psychology</span>
+<h3 class="font-h3 text-stat-value text-on-surface mb-2">Módulo: Mindset Blindado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Aulas exclusivas sobre como reprogramar sua mente para o sucesso.</p>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 6 — AUTORIDADE -->
+<section class="py-24 px-margin-page bg-surface-container-low border-y border-white/5 relative overflow-hidden">
+<div class="absolute inset-0 bg-primary-fixed/5 blur-[150px] rounded-full translate-x-1/2"></div>
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center relative z-10">
+<div class="order-2 lg:order-1 flex justify-center">
+<img alt="Criador do Método" class="w-full max-w-sm rounded-xl card-border object-cover aspect-[3/4]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASroCJINzKn3XV3c3VSv4U3GIeyLGARi_9eOkz-al4fyIcwZyMn22pRYU7LOIkPFxgaGbTfJlzFo-yzJcJGk0UWlYpoDvs0L8-VSfvzIpF2NzgNt8JdBiDvFdOr4QmNpgVwBtq61ZRLfQfJq8yhVRYPrbnkic0pnFZllEMvuQoLqj80Hi2R2BWJDnNKPBMsFwJpyl7LRleDwORz78EOLXE7BOpMWHglsc6dcLTtLhJqMBCoEPvRKdLxBy3orRflMRM9E-ulPYHuLo"/>
+</div>
+<div class="order-1 lg:order-2 flex flex-col space-y-stack-md">
+<div class="inline-flex items-center space-x-2 bg-surface-container card-border rounded-full px-4 py-2 w-max">
+<span class="font-label-bold text-label-bold uppercase text-on-surface">Quem criou o método?</span>
+</div>
+<h2 class="font-h2 text-h2 text-on-surface uppercase">CONHEÇA SEU TREINADOR</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Sou especialista em fisiologia do exercício com mais de 10 anos de experiência transformando corpos. Cansado de ver pessoas frustradas com dietas malucas, decodifiquei a ciência do emagrecimento definitivo e criei o Protocolo Elite.</p>
+<div class="grid grid-cols-2 gap-4 pt-4 border-t border-white/10">
+<div>
+<h4 class="font-h3 text-stat-value text-primary-fixed">10+</h4>
+<p class="font-label-bold text-label-bold text-on-surface-variant uppercase text-xs mt-1">Anos de Experiência</p>
+</div>
+<div>
+<h4 class="font-h3 text-stat-value text-primary-fixed">2k+</h4>
+<p class="font-label-bold text-label-bold text-on-surface-variant uppercase text-xs mt-1">Alunos Transformados</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 7 — DEPOIMENTOS -->
+<section class="py-24 px-margin-page max-w-container-max mx-auto" id="depoimentos">
+<div class="text-center mb-stack-lg">
+<h2 class="font-h2 text-h2 uppercase">HISTÓRIAS REAIS</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-4">Pessoas comuns que alcançaram o shape dos sonhos.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-stack-md">
+<div class="bg-surface-container card-border p-6 rounded flex flex-col items-center text-center relative">
+<div class="absolute -top-3 bg-primary-fixed text-primary-fixed-dim bg-opacity-20 backdrop-blur-sm border border-primary-fixed font-label-bold text-[10px] uppercase px-3 py-1 rounded-full">Resultados Reais</div>
+<div class="w-full h-48 bg-surface-variant rounded mb-4 animate-pulse flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-4xl opacity-50" data-icon="image">image</span>
+<span class="sr-only">Antes e Depois Placeholder</span>
+</div>
+<div class="flex text-primary-fixed mb-2">★★★★★</div>
+<p class="font-body-md text-body-md text-on-surface italic">"Tentei de tudo antes do protocolo. Em 8 semanas eu perdi a pochete que me incomodava há anos. Melhor investimento da vida."</p>
+<p class="font-label-bold text-label-bold text-on-surface-variant mt-4">- Carlos M., 32 anos</p>
+</div>
+<div class="bg-surface-container card-border p-6 rounded flex flex-col items-center text-center relative">
+<div class="absolute -top-3 bg-primary-fixed text-primary-fixed-dim bg-opacity-20 backdrop-blur-sm border border-primary-fixed font-label-bold text-[10px] uppercase px-3 py-1 rounded-full">Resultados Reais</div>
+<div class="w-full h-48 bg-surface-variant rounded mb-4 animate-pulse flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-4xl opacity-50" data-icon="image">image</span>
+<span class="sr-only">Antes e Depois Placeholder</span>
+</div>
+<div class="flex text-primary-fixed mb-2">★★★★★</div>
+<p class="font-body-md text-body-md text-on-surface italic">"Achei que depois dos 40 não tinha mais jeito. A nutrição inteligente mudou meu jogo. Mais energia e 8kg a menos!"</p>
+<p class="font-label-bold text-label-bold text-on-surface-variant mt-4">- Ricardo S., 41 anos</p>
+</div>
+<div class="bg-surface-container card-border p-6 rounded flex flex-col items-center text-center relative">
+<div class="absolute -top-3 bg-primary-fixed text-primary-fixed-dim bg-opacity-20 backdrop-blur-sm border border-primary-fixed font-label-bold text-[10px] uppercase px-3 py-1 rounded-full">Resultados Reais</div>
+<div class="w-full h-48 bg-surface-variant rounded mb-4 animate-pulse flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-4xl opacity-50" data-icon="image">image</span>
+<span class="sr-only">Antes e Depois Placeholder</span>
+</div>
+<div class="flex text-primary-fixed mb-2">★★★★★</div>
+<p class="font-body-md text-body-md text-on-surface italic">"Os treinos curtos salvaram minha rotina corrida. Finalmente consigo manter a constância e ver os músculos aparecendo."</p>
+<p class="font-label-bold text-label-bold text-on-surface-variant mt-4">- Lucas F., 28 anos</p>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 8 — OFERTA E PREÇO -->
+<section class="py-24 px-margin-page bg-surface-container-highest border-y border-primary-fixed/20 relative overflow-hidden" id="oferta">
+<div class="absolute inset-0 bg-gradient-to-b from-primary-fixed/10 to-transparent pointer-events-none"></div>
+<div class="max-w-3xl mx-auto text-center relative z-10 flex flex-col items-center">
+<h2 class="font-h2 text-h2 uppercase mb-6">A HORA DA DECISÃO</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-md">Você pode continuar tentando sozinho e perdendo tempo, ou ter o mapa completo para o resultado hoje.</p>
+<div class="bg-surface card-border p-8 md:p-12 rounded-xl w-full max-w-xl shadow-2xl relative">
+<div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-primary-container text-on-primary-container font-label-bold px-6 py-2 rounded-full uppercase tracking-wider text-sm shadow-lg whitespace-nowrap">
+                Oferta Exclusiva
+            </div>
+<div class="space-y-4 mb-8 pt-4">
+<div class="text-on-surface-variant line-through font-body-lg">De: R$ 297,00</div>
+<div class="font-label-bold uppercase text-sm text-on-surface-variant">Por apenas:</div>
+<div class="font-h1 text-h1 text-primary-fixed tracking-tight">R$ 47<span class="text-2xl">,00</span></div>
+<div class="text-sm text-on-surface-variant">Ou 5x de R$ 10,11 no cartão</div>
+</div>
+<a class="block w-full bg-primary-container text-on-primary-container font-label-bold text-h3 uppercase px-8 py-5 rounded-lg text-center glow-lime hover:scale-[1.02] transition-transform shadow-xl mb-6" href="#">
+                QUERO MEU ACESSO AGORA
+            </a>
+<div class="flex items-center justify-center space-x-4 opacity-70">
+<span class="material-symbols-outlined" data-icon="credit_card">credit_card</span>
+<span class="material-symbols-outlined" data-icon="qr_code_scanner">qr_code_scanner</span>
+<span class="font-label-bold text-xs uppercase text-on-surface-variant">Pagamento 100% Seguro</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 9 — GARANTIA -->
+<section class="py-24 px-margin-page max-w-container-max mx-auto" id="garantia">
+<div class="bg-surface-container card-border p-8 md:p-12 rounded-xl flex flex-col md:flex-row items-center gap-8 border-l-4 border-l-primary-fixed">
+<span class="material-symbols-outlined text-primary-fixed text-8xl" data-icon="verified_user">verified_user</span>
+<div>
+<h2 class="font-h2 text-stat-value uppercase mb-4">GARANTIA INCONDICIONAL DE 7 DIAS</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Seu risco é zero. Entre no programa, veja todo o material, faça os primeiros treinos. Se em até 7 dias você achar que o Protocolo Elite não é para você, basta enviar um e-mail e devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia.</p>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 10 — FAQ -->
+<section class="py-24 px-margin-page bg-surface-container-lowest border-t border-white/5" id="faq">
+<div class="max-w-3xl mx-auto">
+<h2 class="font-h2 text-h2 text-center uppercase mb-stack-lg">PERGUNTAS FREQUENTES</h2>
+<div class="space-y-4">
+<details class="group bg-surface-container card-border rounded p-6 cursor-pointer">
+<summary class="flex justify-between items-center font-h3 text-stat-value text-on-surface outline-none">
+                    O protocolo serve para iniciantes?
+                    <span class="material-symbols-outlined text-primary-fixed transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant pt-4 mt-4 border-t border-white/10">Sim! O programa tem adaptações para todos os níveis. Se você nunca pisou numa academia, começará pela base de forma segura.</p>
+</details>
+<details class="group bg-surface-container card-border rounded p-6 cursor-pointer">
+<summary class="flex justify-between items-center font-h3 text-stat-value text-on-surface outline-none">
+                    Preciso ir à academia?
+                    <span class="material-symbols-outlined text-primary-fixed transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant pt-4 mt-4 border-t border-white/10">Não obrigatoriamente. O protocolo inclui opções de treinos eficazes que podem ser feitos em casa usando apenas o peso do corpo ou equipamentos básicos.</p>
+</details>
+<details class="group bg-surface-container card-border rounded p-6 cursor-pointer">
+<summary class="flex justify-between items-center font-h3 text-stat-value text-on-surface outline-none">
+                    Vou ter que passar fome?
+                    <span class="material-symbols-outlined text-primary-fixed transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant pt-4 mt-4 border-t border-white/10">Definitivamente não. O foco é na nutrição inteligente. Você comerá alimentos nutritivos e saciantes nas quantidades certas para o seu objetivo.</p>
+</details>
+<details class="group bg-surface-container card-border rounded p-6 cursor-pointer">
+<summary class="flex justify-between items-center font-h3 text-stat-value text-on-surface outline-none">
+                    Como recebo o acesso?
+                    <span class="material-symbols-outlined text-primary-fixed transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant pt-4 mt-4 border-t border-white/10">Imediatamente após a confirmação do pagamento, você receberá um e-mail com seus dados de login para acessar a área exclusiva de membros.</p>
+</details>
+<details class="group bg-surface-container card-border rounded p-6 cursor-pointer">
+<summary class="flex justify-between items-center font-h3 text-stat-value text-on-surface outline-none">
+                    Em quanto tempo vejo resultados?
+                    <span class="material-symbols-outlined text-primary-fixed transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant pt-4 mt-4 border-t border-white/10">Muitos alunos relatam mudanças visíveis já na segunda semana, mas o protocolo completo dura 8 semanas para a transformação total.</p>
+</details>
+<details class="group bg-surface-container card-border rounded p-6 cursor-pointer">
+<summary class="flex justify-between items-center font-h3 text-stat-value text-on-surface outline-none">
+                    O pagamento é seguro?
+                    <span class="material-symbols-outlined text-primary-fixed transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant pt-4 mt-4 border-t border-white/10">Sim, utilizamos uma das maiores plataformas de pagamento do Brasil, com criptografia de ponta a ponta para proteger seus dados.</p>
+</details>
+<details class="group bg-surface-container card-border rounded p-6 cursor-pointer">
+<summary class="flex justify-between items-center font-h3 text-stat-value text-on-surface outline-none">
+                    Por quanto tempo tenho acesso?
+                    <span class="material-symbols-outlined text-primary-fixed transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+</summary>
+<p class="font-body-md text-body-md text-on-surface-variant pt-4 mt-4 border-t border-white/10">O acesso ao Protocolo Elite e todos os bônus é de 1 ano (12 meses) a partir da data da compra.</p>
+</details>
+</div>
+</div>
+</section>
+<!-- SEÇÃO 11 — CTA FINAL -->
+<section class="py-24 px-margin-page max-w-container-max mx-auto text-center">
+<h2 class="font-h1 text-h2 uppercase mb-6 text-on-surface">ÚLTIMA CHANCE</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-2xl mx-auto">Não deixe para amanhã o corpo que você pode começar a construir hoje. A oferta exclusiva de R$ 47 é por tempo limitado.</p>
+<a class="inline-block bg-primary-container text-on-primary-container font-label-bold text-stat-value uppercase px-12 py-5 rounded-lg glow-lime hover:scale-[1.02] transition-transform shadow-xl" href="#oferta">
+        SIM, QUERO ENTRAR PARA A ELITE
+    </a>
+</section>
+<!-- FOOTER (RODAPÉ LEGAL) -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest text-primary-fixed dark:text-primary-fixed w-full py-stack-lg border-t border-white/5">
+<div class="flex flex-col items-center justify-center space-y-stack-md px-margin-page max-w-container-max mx-auto">
+<div class="font-h3 text-stat-value text-primary-fixed tracking-tighter italic opacity-80 hover:opacity-100 transition-opacity">ELITE PE</div>
+<div class="flex flex-wrap justify-center gap-stack-md">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-fixed transition-colors" href="#">Termos de Uso</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-fixed transition-colors" href="#">Política de Privacidade</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-fixed transition-colors" href="#">Aviso Legal</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-fixed transition-colors" href="#">Contato</a>
+</div>
+<div class="text-center text-sm text-on-surface-variant opacity-60 max-w-4xl space-y-2">
+<p>Este produto não substitui o parecer profissional. Sempre consulte um profissional da saúde para tratar de assuntos relativos à saúde.</p>
+<p>Os resultados podem variar de pessoa para pessoa e não são garantidos.</p>
+<p>© 2024 ELITE PERFORMANCE. TODOS OS DIREITOS RESERVADOS.</p>
+</div>
+</div>
+</footer>
+</body></html>
